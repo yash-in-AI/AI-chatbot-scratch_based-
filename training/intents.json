@@ -1,0 +1,483 @@
+ {
+  "intents": [
+    {
+      "tag": "department",
+      "patterns": [
+        "which department does your father work in",
+        "what is the department name",
+        "which organization does your father work for",
+        "what is the name of the department",
+        "which government department",
+        "where does your father work",
+        "tell me about the department",
+        "father ka department konsa hai",
+        "department ka naam kya hai"
+      ],
+      "responses": [
+        "My father works in Pakistan Post Office department.",
+        "Father is employed at Pakistan Post Office.",
+        "The department is Pakistan Post Office.",
+        "My father serves in Pakistan Post Office."
+      ]
+    },
+    {
+      "tag": "branch",
+      "patterns": [
+        "which branch does your father work in",
+        "what is the branch name",
+        "which specific branch",
+        "what branch is he in",
+        "tell me about the branch",
+        "accounts branch",
+        "budget branch",
+        "accounts and budget branch",
+        "father ki branch konsi hai",
+        "branch ka naam kya hai"
+      ],
+      "responses": [
+        "My father works in Accounts and Budget branch at Pakistan Post Office.",
+        "Father is in the Accounts and Budget branch.",
+        "The branch name is Accounts and Budget.",
+        "He handles Accounts and Budget branch."
+      ]
+    },
+    {
+      "tag": "profession",
+      "patterns": [
+        "what is your father's profession",
+        "what does your father do",
+        "what is his job title",
+        "what work does your father do",
+        "what is his position",
+        "what is his role",
+        "tell me about father's job",
+        "father ka profession kya hai",
+        "father ki job kya hai",
+        "what is an assistant account officer",
+        "assistant account officer kya hota hai"
+      ],
+      "responses": [
+        "My father is an Assistant Account Officer at Pakistan Post Office.",
+        "Father works as Assistant Account Officer at Pakistan Post Office.",
+        "He holds the position of Assistant Account Officer.",
+        "My father's profession is Assistant Account Officer in Pakistan Post Office department."
+      ]
+    },
+    {
+      "tag": "grade",
+      "patterns": [
+        "what was your father's grade",
+        "father ka grade kya tha",
+        "what is his grade",
+        "which grade was your father in",
+        "grade 16",
+        "16th grade",
+        "what was his pay scale",
+        "father ki grade kya thi",
+        "tell me about father's grade",
+        "what grade did your father have"
+      ],
+      "responses": [
+        "My father was in Grade 16 at Pakistan Post Office.",
+        "Father held Grade 16 position.",
+        "He was a Grade 16 officer at Pakistan Post Office.",
+        "My father's grade was 16."
+      ]
+    },
+    {
+      "tag": "administration",
+      "patterns": [
+        "what type of administration does your father handle",
+        "what matters does he deal with",
+        "what does his administration cover",
+        "administration type kya hai",
+        "what are his administration responsibilities",
+        "father kis cheez se related kaam karte hain",
+        "accounts and budget matters",
+        "all matters related to accounts"
+      ],
+      "responses": [
+        "My father handles all matters related to Accounts and Budget at Pakistan Post Office.",
+        "He deals with all accounts and budget related issues.",
+        "Father's administration covers everything about Accounts and Budget."
+      ]
+    },
+    {
+      "tag": "experience",
+      "patterns": [
+        "how much experience does your father have",
+        "how many years of experience",
+        "what is his work experience",
+        "how long has he been working",
+        "total experience",
+        "experience in years",
+        "father ka experience kitna hai",
+        "kitne saal ka experience hai",
+        "how long did he work"
+      ],
+      "responses": [
+        "My father has 15 years of experience at Pakistan Post Office.",
+        "He has been working for 15 years.",
+        "Father has 15 years of experience in Pakistan Post Office.",
+        "His total experience is 15 years."
+      ]
+    },
+    {
+      "tag": "staff_quantity",
+      "patterns": [
+        "how many staff does your father handle",
+        "how many people work under him",
+        "how many subordinates does he have",
+        "what is his team size",
+        "how many employees under him",
+        "staff strength",
+        "number of employees under father",
+        "father kitne logon ko handle karte hain",
+        "kitne staff hain"
+      ],
+      "responses": [
+        "My father handles 15 staff members at Pakistan Post Office.",
+        "There are 15 people working under my father.",
+        "He manages a team of 15 persons.",
+        "Father has 15 subordinates under his supervision."
+      ]
+    },
+    {
+      "tag": "attendance_system",
+      "patterns": [
+        "what attendance system is used",
+        "how is attendance marked",
+        "what is biometric attendance",
+        "what is rollcall system",
+        "attendance register system",
+        "how does father check attendance",
+        "attendance process kya hai",
+        "biometric system kya hai"
+      ],
+      "responses": [
+        "They use Biometric Attendance System and Rollcall on Attendance Register at Pakistan Post Office.",
+        "Attendance is marked through biometric system and rollcall register.",
+        "Father uses both biometric system and attendance register for marking attendance."
+      ]
+    },
+    {
+      "tag": "discipline",
+      "patterns": [
+        "how does father maintain discipline",
+        "how is discipline enforced",
+        "does father maintain strict discipline",
+        "discipline system kya hai",
+        "father discipline kaise handle karte hain",
+        "strictly watch discipline"
+      ],
+      "responses": [
+        "Father strictly watches discipline in the office at Pakistan Post Office.",
+        "He ensures strict discipline among all staff members.",
+        "Discipline is strictly maintained under father's supervision."
+      ]
+    },
+    {
+      "tag": "diary_system",
+      "patterns": [
+        "what is diary system",
+        "how is diary maintained",
+        "diary system for officials",
+        "does father maintain diary system",
+        "maintain diary system of each official",
+        "diary system kya hai"
+      ],
+      "responses": [
+        "Father maintains a diary system for each official at Pakistan Post Office.",
+        "Every official has to maintain a diary system under father's supervision.",
+        "The diary system is properly maintained for each employee."
+      ]
+    },
+    {
+      "tag": "performance_check",
+      "patterns": [
+        "how does father check employee performance",
+        "how are employees evaluated",
+        "performance evaluation system",
+        "does father review employee performance",
+        "employee performance review",
+        "father performance kaise check karte hain"
+      ],
+      "responses": [
+        "Father checks the performance of all employees regularly at Pakistan Post Office.",
+        "Employee performance is monitored and evaluated by my father.",
+        "He regularly reviews the performance of his staff members."
+      ]
+    },
+    {
+      "tag": "working_hours",
+      "patterns": [
+        "how many hours does your father work",
+        "what are the working hours",
+        "how many hours per day",
+        "daily working hours",
+        "office timing kya hai",
+        "work hours per day",
+        "father kitne ghante kaam karte hain",
+        "kitna time office mein rehte hain"
+      ],
+      "responses": [
+        "My father works 8 hours daily at Pakistan Post Office.",
+        "His working hours are 8 hours per day.",
+        "Father works 8 hours every day.",
+        "The daily working hours at Pakistan Post Office are 8."
+      ]
+    },
+    {
+      "tag": "daily_responsibility",
+      "patterns": [
+        "what are father's daily responsibilities",
+        "what does father do daily",
+        "what are his everyday responsibilities",
+        "daily work routine",
+        "what responsibilities does father have daily",
+        "rozana kya kaam karte hain",
+        "father ki daily duties kya hain"
+      ],
+      "responses": [
+        "Father's daily responsibilities at Pakistan Post Office include: maintaining budget and expenditure statements, processing contingent bills, issuing expenditure sanctions, preparing payrolls, reconciling expenditure, dealing with internal and external audit paragraphs, checking contingencies, and arranging bill payments."
+      ]
+    },
+    {
+      "tag": "budget_maintenance",
+      "patterns": [
+        "how does father maintain budget",
+        "what is budget maintenance",
+        "how are expenditure statements maintained",
+        "does father handle budget",
+        "father budget kaise handle karte hain",
+        "budget and expenditure statements"
+      ],
+      "responses": [
+        "Father maintains budget and expenditure statements regularly at Pakistan Post Office.",
+        "He is responsible for maintaining all budget and expenditure records.",
+        "Budget maintenance is one of father's key responsibilities."
+      ]
+    },
+    {
+      "tag": "contingent_bills",
+      "patterns": [
+        "what are contingent bills",
+        "how are contingent bills processed",
+        "does father process contingent bills",
+        "contingent bills processing",
+        "father contingent bills kaise process karte hain",
+        "contingent bills kya hain"
+      ],
+      "responses": [
+        "Father processes contingent bills as part of his daily work at Pakistan Post Office.",
+        "He handles all contingent bill processing.",
+        "Contingent bills are processed by my father."
+      ]
+    },
+    {
+      "tag": "payroll",
+      "patterns": [
+        "how are payrolls prepared",
+        "who prepares the payrolls",
+        "does father handle payroll",
+        "payroll preparation process",
+        "salary preparation system",
+        "father payroll kaise prepare karte hain"
+      ],
+      "responses": [
+        "Father gets payrolls prepared for all staff members at Pakistan Post Office.",
+        "He oversees the preparation of payrolls.",
+        "Payroll preparation is handled under father's supervision."
+      ]
+    },
+    {
+      "tag": "audit",
+      "patterns": [
+        "how does father handle audit",
+        "what is internal audit",
+        "what is external audit",
+        "what are audit paragraphs",
+        "does father deal with audit",
+        "father audit kaise handle karte hain",
+        "audit process kya hai"
+      ],
+      "responses": [
+        "Father deals with both internal and external audit paragraphs at Pakistan Post Office.",
+        "He handles all audit-related matters including internal and external audits.",
+        "Audit paragraphs are managed by my father effectively."
+      ]
+    },
+    {
+      "tag": "office_record",
+      "patterns": [
+        "how is office record maintained",
+        "how are documents managed",
+        "record maintenance system",
+        "how are files arranged",
+        "father record kaise maintain karte hain",
+        "office record system kya hai"
+      ],
+      "responses": [
+        "Office record at Pakistan Post Office is maintained properly, kept in specially prepared shelves, arranged categorically, and organized alphabetically and serially numbered where necessary."
+      ]
+    },
+    {
+      "tag": "problem_solving",
+      "patterns": [
+        "how does father solve problems",
+        "how are urgent issues resolved",
+        "what priority is given to urgent work",
+        "father problems kaise solve karte hain",
+        "urgent work handling",
+        "problem solving approach kya hai"
+      ],
+      "responses": [
+        "The urgent nature of work is given top priority and such issues are resolved on first hand by my father at Pakistan Post Office.",
+        "Father prioritizes urgent work and resolves issues immediately.",
+        "He handles urgent matters with top priority."
+      ]
+    },
+    {
+      "tag": "complaint_handling",
+      "patterns": [
+        "how are complaints handled",
+        "what is digital complaint system",
+        "how does father handle complaints",
+        "what is feedback system for complaints",
+        "what is track and trace system for complaints",
+        "complaint handling system kya hai"
+      ],
+      "responses": [
+        "A digital system has been introduced at Pakistan Post Office for handling all types of complaints. Complainants are considered valuable and given feedback along with track and trace system."
+      ]
+    },
+    {
+      "tag": "deadline_missing",
+      "patterns": [
+        "what happens if deadline is missed",
+        "what happens on failure to meet deadline",
+        "what are the consequences of missing deadline",
+        "is there punishment for missing deadline",
+        "what if work is not completed on time",
+        "deadline miss hone par kya hota hai"
+      ],
+      "responses": [
+        "At Pakistan Post Office, in case of failure in compliance or resolving any issue, the responsible person is taken to task seriously. If deemed necessary, they are punished under rules and regulations. All efforts are made to complete urgent work within given time frame."
+      ]
+    },
+    {
+      "tag": "difficult_situation",
+      "patterns": [
+        "what is the most difficult situation father faced",
+        "what challenges did father face",
+        "what was the hardest task",
+        "what are departmental account committees",
+        "what are public account committees",
+        "difficult task during meetings",
+        "sabse mushkil waqt kya tha"
+      ],
+      "responses": [
+        "The most difficult situation at Pakistan Post Office was when online meetings with Departmental Account Committees and Public Account Committees were arranged. The hardest task was to get data from subordinate offices."
+      ]
+    },
+    {
+      "tag": "common_mistake",
+      "patterns": [
+        "what are common office mistakes",
+        "what mistakes happen in office",
+        "what is misclassification of expenditure",
+        "frequent errors in office",
+        "common mistakes kya hain",
+        "aam galtiyan kya hoti hain"
+      ],
+      "responses": [
+        "The common mistake mostly committed at Pakistan Post Office is misclassification of different types of expenditure."
+      ]
+    },
+    {
+      "tag": "important_lesson",
+      "patterns": [
+        "what is the important lesson learned",
+        "what did father learn from his experience",
+        "what are the key lessons",
+        "what lesson does father give",
+        "staff should be punctual",
+        "honesty at work",
+        "rules and regulations at work"
+      ],
+      "responses": [
+        "The important lesson from father's experience at Pakistan Post Office is that staff should be punctual in their duties, work honestly and diligently under prescribed rules and regulations, adopt high moral values, be cooperative with colleagues, and respect their seniors."
+      ]
+    },
+    {
+      "tag": "punctuality",
+      "patterns": [
+        "why is punctuality important",
+        "what does father say about punctuality",
+        "why should staff be punctual",
+        "on time attendance",
+        "importance of punctuality",
+        "punctuality kyun zaroori hai"
+      ],
+      "responses": [
+        "Father emphasizes that staff should be punctual in their duties because it is essential for smooth office operations at Pakistan Post Office."
+      ]
+    },
+    {
+      "tag": "honesty",
+      "patterns": [
+        "what does father say about honesty",
+        "why is honesty important at work",
+        "should staff work honestly",
+        "honesty at workplace",
+        "father honesty ke bare mein kya kehte hain"
+      ],
+      "responses": [
+        "Father believes that staff should work honestly and with diligence under prescribed rules and regulations at Pakistan Post Office."
+      ]
+    },
+    {
+      "tag": "moral_values",
+      "patterns": [
+        "what are the moral values",
+        "what moral values does father emphasize",
+        "high moral values at work",
+        "why are moral values important",
+        "father moral values ke bare mein kya kehte hain"
+      ],
+      "responses": [
+        "Father says that staff should adopt high moral values and be cooperative with their colleagues at Pakistan Post Office."
+      ]
+    },
+    {
+      "tag": "respect_seniors",
+      "patterns": [
+        "what does father say about respecting seniors",
+        "why should we respect seniors",
+        "importance of respecting seniors",
+        "seniors ka respect karna kyun zaroori hai",
+        "father seniors ke bare mein kya kehte hain"
+      ],
+      "responses": [
+        "Father teaches that everyone should respect their seniors and be cooperative with colleagues at Pakistan Post Office."
+      ]
+    },
+    {
+      "tag": "office_name",
+      "patterns": [
+        "what is the office name",
+        "where does your father work",
+        "office ka naam kya hai",
+        "which office does father work in",
+        "pakistan post office",
+        "tell me about the office",
+        "father ka office konsa hai"
+      ],
+      "responses": [
+        "My father works at Pakistan Post Office.",
+        "The office name is Pakistan Post Office.",
+        "Father is employed at Pakistan Post Office in Accounts and Budget branch."
+      ]
+    }
+  ]
+}
